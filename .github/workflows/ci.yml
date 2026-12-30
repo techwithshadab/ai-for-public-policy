@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Generate the synthetic village
+        run: python demos/01-land-record-time-machine/src/generate_village.py
+      - name: Time Machine tests
+        run: python -m pytest demos/01-land-record-time-machine/tests -q
+      - name: Every terminal demo runs
+        run: |
+          python demos/02-consultation-triage/src/triage.py > /dev/null
+          python demos/03-indic-register-extraction/src/extract.py --pages 3 > /dev/null
+          python demos/04-policy-doc-qa/src/ask.py --calibrate > /dev/null
+          python demos/05-notification-diff/src/diffnote.py > /dev/null

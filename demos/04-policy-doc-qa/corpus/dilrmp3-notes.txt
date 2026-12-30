@@ -1,0 +1,5 @@
+The Digital India Land Records Modernisation Programme (DILRMP) 3.0 was launched on 10 September 2026 as a central sector scheme with an outlay of Rs 565.50 crore covering the period 2026-27 to 2030-31. It carries one hundred per cent central funding and is released against performance through the Public Financial Management System.
+
+Under DILRMP 3.0 each state is asked to develop its own Land Stack by integrating its land related datasets and systems through application programming interfaces. The state Land Stacks are intended to form a federated National Land Stack enabling interoperability and information exchange, while data ownership and control remain with the respective authorities.
+
+Named components of DILRMP 3.0 include core GIS, Land Stack software development, modernisation of sub registrar offices and a registration repository. The guidelines do not prescribe the terms on which third parties may access state land records, nor the consent basis, pricing or liability that would attach to such access.
