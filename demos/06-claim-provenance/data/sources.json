@@ -1,0 +1,39 @@
+[
+  {
+    "id": "S1",
+    "title": "Digital India Land Records Modernisation Programme 3.0, Department of Land Resources",
+    "publisher": "Ministry of Rural Development, Government of India",
+    "url": "https://dolr.gov.in/",
+    "retrieved": "2026-12-28",
+    "note": "Launched 10 September 2026. Outlay and period taken from the scheme announcement."
+  },
+  {
+    "id": "S2",
+    "title": "Assam Right to Public Services Act, 2012",
+    "publisher": "Government of Assam",
+    "url": "https://arpsc.assam.gov.in/",
+    "retrieved": "2026-12-28",
+    "note": "Section 4 notified services carry a stipulated time limit and an appeal ladder."
+  },
+  {
+    "id": "S3",
+    "title": "Annual Status of Education Report (Rural) 2024",
+    "publisher": "ASER Centre",
+    "url": "https://asercentre.org/",
+    "retrieved": "2026-12-28"
+  },
+  {
+    "id": "S4",
+    "title": "Digital Personal Data Protection Act, 2023",
+    "publisher": "Ministry of Electronics and Information Technology",
+    "url": "https://www.meity.gov.in/",
+    "retrieved": "2026-12-28"
+  },
+  {
+    "id": "S5",
+    "title": "Agriculture Census 2015-16, All India Report on Number and Area of Operational Holdings",
+    "publisher": "Ministry of Agriculture and Farmers Welfare",
+    "url": "https://agcensus.da.gov.in/",
+    "retrieved": "2026-12-28"
+  }
+]

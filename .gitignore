@@ -5,3 +5,4 @@ venv/
 .pytest_cache/
 .DS_Store
 demos/01-land-record-time-machine/data/village.db
+demos/09-notification-watch/data/state.json

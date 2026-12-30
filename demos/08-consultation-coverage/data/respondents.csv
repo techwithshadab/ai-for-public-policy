@@ -1,0 +1,331 @@
+response_id,district,holding_class,channel
+R0001,Sonitpur,semi-medium,camp
+R0002,Sonitpur,semi-medium,web form
+R0003,Kamrup Metropolitan,semi-medium,email
+R0004,Jorhat,marginal,web form
+R0005,Kamrup Metropolitan,medium,email
+R0006,Kamrup Metropolitan,large,camp
+R0007,Barpeta,semi-medium,web form
+R0008,Kamrup Metropolitan,semi-medium,web form
+R0009,Kamrup Metropolitan,marginal,web form
+R0010,Sonitpur,small,post
+R0011,Dhubri,semi-medium,web form
+R0012,Barpeta,small,web form
+R0013,Karbi Anglong,large,post
+R0014,Jorhat,small,web form
+R0015,Kamrup Metropolitan,marginal,email
+R0016,Sonitpur,medium,web form
+R0017,Karbi Anglong,medium,web form
+R0018,Kamrup Metropolitan,medium,web form
+R0019,Karbi Anglong,small,web form
+R0020,Barpeta,medium,web form
+R0021,Kamrup Metropolitan,small,camp
+R0022,Jorhat,marginal,web form
+R0023,Kamrup Metropolitan,marginal,email
+R0024,Kamrup Metropolitan,semi-medium,web form
+R0025,Kamrup Metropolitan,semi-medium,web form
+R0026,Barpeta,marginal,web form
+R0027,Kamrup Metropolitan,small,camp
+R0028,Jorhat,small,camp
+R0029,Kamrup Metropolitan,small,post
+R0030,Barpeta,marginal,camp
+R0031,Kamrup Metropolitan,small,email
+R0032,Kamrup Metropolitan,small,web form
+R0033,Kamrup Metropolitan,semi-medium,web form
+R0034,Barpeta,small,web form
+R0035,Karbi Anglong,semi-medium,web form
+R0036,Jorhat,marginal,web form
+R0037,Jorhat,medium,web form
+R0038,Kamrup Metropolitan,semi-medium,camp
+R0039,Kamrup Metropolitan,large,camp
+R0040,Barpeta,small,web form
+R0041,Kamrup Metropolitan,large,web form
+R0042,Jorhat,small,post
+R0043,Barpeta,small,web form
+R0044,Jorhat,marginal,web form
+R0045,Dhubri,medium,web form
+R0046,Kamrup Metropolitan,medium,web form
+R0047,Kamrup Metropolitan,small,web form
+R0048,Kamrup Metropolitan,marginal,web form
+R0049,Barpeta,marginal,web form
+R0050,Jorhat,large,email
+R0051,Jorhat,semi-medium,web form
+R0052,Kamrup Metropolitan,marginal,camp
+R0053,Jorhat,large,web form
+R0054,Barpeta,semi-medium,email
+R0055,Kamrup Metropolitan,large,web form
+R0056,Dhubri,semi-medium,camp
+R0057,Jorhat,semi-medium,email
+R0058,Jorhat,small,email
+R0059,Jorhat,medium,web form
+R0060,Jorhat,medium,web form
+R0061,Barpeta,small,web form
+R0062,Barpeta,marginal,email
+R0063,Karbi Anglong,medium,email
+R0064,Sonitpur,semi-medium,web form
+R0065,Sonitpur,medium,web form
+R0066,Jorhat,marginal,web form
+R0067,Sonitpur,marginal,email
+R0068,Sonitpur,semi-medium,camp
+R0069,Kamrup Metropolitan,marginal,web form
+R0070,Jorhat,marginal,web form
+R0071,Jorhat,semi-medium,web form
+R0072,Jorhat,small,email
+R0073,Kamrup Metropolitan,small,email
+R0074,Jorhat,medium,web form
+R0075,Barpeta,small,web form
+R0076,Sonitpur,medium,post
+R0077,Jorhat,large,web form
+R0078,Kamrup Metropolitan,small,web form
+R0079,Kamrup Metropolitan,small,email
+R0080,Sonitpur,small,post
+R0081,Karbi Anglong,small,web form
+R0082,Kamrup Metropolitan,medium,web form
+R0083,Jorhat,semi-medium,web form
+R0084,Jorhat,marginal,web form
+R0085,Sonitpur,marginal,post
+R0086,Kamrup Metropolitan,marginal,web form
+R0087,Barpeta,small,email
+R0088,Barpeta,medium,camp
+R0089,Jorhat,marginal,web form
+R0090,Kamrup Metropolitan,marginal,web form
+R0091,Jorhat,marginal,web form
+R0092,Kamrup Metropolitan,semi-medium,web form
+R0093,Barpeta,medium,web form
+R0094,Jorhat,medium,web form
+R0095,Majuli,semi-medium,web form
+R0096,Sonitpur,semi-medium,camp
+R0097,Sonitpur,semi-medium,post
+R0098,Jorhat,large,web form
+R0099,Barpeta,marginal,email
+R0100,Jorhat,semi-medium,email
+R0101,Kamrup Metropolitan,medium,camp
+R0102,Karbi Anglong,semi-medium,email
+R0103,Kamrup Metropolitan,medium,post
+R0104,Kamrup Metropolitan,marginal,web form
+R0105,Dhubri,medium,web form
+R0106,Kamrup Metropolitan,medium,web form
+R0107,Jorhat,marginal,web form
+R0108,Jorhat,marginal,web form
+R0109,Dhubri,semi-medium,post
+R0110,Jorhat,large,web form
+R0111,Majuli,marginal,web form
+R0112,Dhubri,small,email
+R0113,Barpeta,semi-medium,post
+R0114,Dhubri,small,web form
+R0115,Jorhat,medium,web form
+R0116,Jorhat,large,web form
+R0117,Barpeta,marginal,web form
+R0118,Sonitpur,semi-medium,web form
+R0119,Karbi Anglong,semi-medium,web form
+R0120,Jorhat,semi-medium,web form
+R0121,Jorhat,marginal,web form
+R0122,Sonitpur,large,camp
+R0123,Kamrup Metropolitan,small,web form
+R0124,Sonitpur,medium,camp
+R0125,Sonitpur,small,web form
+R0126,Barpeta,medium,web form
+R0127,Jorhat,marginal,web form
+R0128,Kamrup Metropolitan,semi-medium,web form
+R0129,Kamrup Metropolitan,semi-medium,web form
+R0130,Jorhat,marginal,web form
+R0131,Kamrup Metropolitan,marginal,web form
+R0132,Sonitpur,small,web form
+R0133,Dhubri,marginal,web form
+R0134,Barpeta,semi-medium,web form
+R0135,Jorhat,semi-medium,post
+R0136,Kamrup Metropolitan,semi-medium,email
+R0137,Jorhat,small,web form
+R0138,Majuli,marginal,camp
+R0139,Jorhat,marginal,web form
+R0140,Jorhat,small,web form
+R0141,Jorhat,small,email
+R0142,Kamrup Metropolitan,small,email
+R0143,Kamrup Metropolitan,marginal,email
+R0144,Jorhat,large,web form
+R0145,Sonitpur,medium,web form
+R0146,Jorhat,marginal,web form
+R0147,Kamrup Metropolitan,marginal,web form
+R0148,Dhubri,semi-medium,web form
+R0149,Kamrup Metropolitan,marginal,post
+R0150,Karbi Anglong,medium,web form
+R0151,Kamrup Metropolitan,large,web form
+R0152,Jorhat,small,web form
+R0153,Dhubri,small,web form
+R0154,Kamrup Metropolitan,semi-medium,post
+R0155,Kamrup Metropolitan,small,email
+R0156,Sonitpur,marginal,web form
+R0157,Dhubri,marginal,camp
+R0158,Jorhat,semi-medium,post
+R0159,Barpeta,small,web form
+R0160,Sonitpur,large,email
+R0161,Kamrup Metropolitan,medium,email
+R0162,Jorhat,medium,web form
+R0163,Jorhat,medium,email
+R0164,Jorhat,medium,web form
+R0165,Jorhat,marginal,web form
+R0166,Sonitpur,marginal,web form
+R0167,Barpeta,semi-medium,web form
+R0168,Majuli,semi-medium,web form
+R0169,Barpeta,semi-medium,web form
+R0170,Sonitpur,large,email
+R0171,Jorhat,medium,camp
+R0172,Kamrup Metropolitan,semi-medium,email
+R0173,Kamrup Metropolitan,small,web form
+R0174,Kamrup Metropolitan,small,web form
+R0175,Kamrup Metropolitan,medium,web form
+R0176,Sonitpur,large,web form
+R0177,Karbi Anglong,semi-medium,email
+R0178,Kamrup Metropolitan,semi-medium,email
+R0179,Kamrup Metropolitan,medium,web form
+R0180,Sonitpur,marginal,web form
+R0181,Barpeta,marginal,camp
+R0182,Sonitpur,semi-medium,web form
+R0183,Kamrup Metropolitan,small,email
+R0184,Dhubri,small,email
+R0185,Kamrup Metropolitan,marginal,web form
+R0186,Kamrup Metropolitan,marginal,email
+R0187,Sonitpur,medium,email
+R0188,Kamrup Metropolitan,large,camp
+R0189,Kamrup Metropolitan,medium,web form
+R0190,Sonitpur,large,web form
+R0191,Dhubri,large,email
+R0192,Sonitpur,large,email
+R0193,Barpeta,marginal,email
+R0194,Sonitpur,marginal,web form
+R0195,Dhubri,marginal,web form
+R0196,Barpeta,small,web form
+R0197,Barpeta,small,email
+R0198,Dhubri,large,camp
+R0199,Jorhat,marginal,web form
+R0200,Jorhat,medium,email
+R0201,Kamrup Metropolitan,small,email
+R0202,Barpeta,semi-medium,email
+R0203,Jorhat,marginal,web form
+R0204,Karbi Anglong,medium,post
+R0205,Kamrup Metropolitan,marginal,web form
+R0206,Sonitpur,semi-medium,web form
+R0207,Dhubri,marginal,web form
+R0208,Jorhat,semi-medium,email
+R0209,Sonitpur,small,web form
+R0210,Kamrup Metropolitan,semi-medium,post
+R0211,Kamrup Metropolitan,marginal,email
+R0212,Barpeta,medium,web form
+R0213,Sonitpur,small,email
+R0214,Sonitpur,semi-medium,camp
+R0215,Kamrup Metropolitan,semi-medium,email
+R0216,Majuli,small,web form
+R0217,Kamrup Metropolitan,medium,web form
+R0218,Kamrup Metropolitan,semi-medium,web form
+R0219,Jorhat,small,email
+R0220,Kamrup Metropolitan,marginal,email
+R0221,Kamrup Metropolitan,small,email
+R0222,Jorhat,small,web form
+R0223,Kamrup Metropolitan,semi-medium,web form
+R0224,Kamrup Metropolitan,semi-medium,web form
+R0225,Majuli,large,camp
+R0226,Sonitpur,medium,web form
+R0227,Kamrup Metropolitan,small,camp
+R0228,Jorhat,small,web form
+R0229,Kamrup Metropolitan,small,web form
+R0230,Sonitpur,marginal,web form
+R0231,Jorhat,semi-medium,post
+R0232,Barpeta,marginal,email
+R0233,Jorhat,small,web form
+R0234,Dhubri,semi-medium,web form
+R0235,Karbi Anglong,semi-medium,email
+R0236,Kamrup Metropolitan,semi-medium,email
+R0237,Kamrup Metropolitan,marginal,email
+R0238,Jorhat,marginal,email
+R0239,Kamrup Metropolitan,semi-medium,email
+R0240,Kamrup Metropolitan,marginal,email
+R0241,Dhubri,medium,web form
+R0242,Kamrup Metropolitan,large,email
+R0243,Sonitpur,semi-medium,email
+R0244,Jorhat,medium,web form
+R0245,Jorhat,semi-medium,post
+R0246,Jorhat,medium,camp
+R0247,Karbi Anglong,semi-medium,web form
+R0248,Jorhat,medium,web form
+R0249,Sonitpur,marginal,email
+R0250,Karbi Anglong,small,web form
+R0251,Kamrup Metropolitan,small,web form
+R0252,Karbi Anglong,marginal,web form
+R0253,Kamrup Metropolitan,semi-medium,email
+R0254,Kamrup Metropolitan,marginal,web form
+R0255,Barpeta,medium,web form
+R0256,Kamrup Metropolitan,marginal,web form
+R0257,Kamrup Metropolitan,semi-medium,web form
+R0258,Kamrup Metropolitan,marginal,web form
+R0259,Kamrup Metropolitan,medium,web form
+R0260,Dhubri,medium,web form
+R0261,Kamrup Metropolitan,medium,camp
+R0262,Kamrup Metropolitan,semi-medium,camp
+R0263,Sonitpur,marginal,web form
+R0264,Majuli,medium,web form
+R0265,Dhubri,semi-medium,web form
+R0266,Karbi Anglong,semi-medium,web form
+R0267,Kamrup Metropolitan,small,web form
+R0268,Jorhat,semi-medium,web form
+R0269,Kamrup Metropolitan,marginal,web form
+R0270,Kamrup Metropolitan,medium,web form
+R0271,Barpeta,large,web form
+R0272,Dhubri,marginal,email
+R0273,Kamrup Metropolitan,medium,post
+R0274,Jorhat,marginal,web form
+R0275,Jorhat,marginal,web form
+R0276,Sonitpur,large,web form
+R0277,Jorhat,small,email
+R0278,Sonitpur,medium,web form
+R0279,Jorhat,marginal,web form
+R0280,Dhubri,marginal,post
+R0281,Kamrup Metropolitan,small,web form
+R0282,Kamrup Metropolitan,small,email
+R0283,Kamrup Metropolitan,semi-medium,web form
+R0284,Sonitpur,small,camp
+R0285,Jorhat,semi-medium,web form
+R0286,Sonitpur,semi-medium,web form
+R0287,Barpeta,small,web form
+R0288,Karbi Anglong,medium,web form
+R0289,Barpeta,small,web form
+R0290,Dhubri,small,web form
+R0291,Sonitpur,semi-medium,web form
+R0292,Kamrup Metropolitan,semi-medium,web form
+R0293,Majuli,semi-medium,email
+R0294,Kamrup Metropolitan,medium,web form
+R0295,Kamrup Metropolitan,marginal,email
+R0296,Jorhat,marginal,web form
+R0297,Jorhat,semi-medium,web form
+R0298,Kamrup Metropolitan,marginal,web form
+R0299,Sonitpur,marginal,camp
+R0300,Sonitpur,semi-medium,email
+R0301,Jorhat,medium,web form
+R0302,Kamrup Metropolitan,small,web form
+R0303,Sonitpur,semi-medium,camp
+R0304,Jorhat,semi-medium,web form
+R0305,Kamrup Metropolitan,small,web form
+R0306,Barpeta,marginal,web form
+R0307,Sonitpur,medium,post
+R0308,Barpeta,marginal,email
+R0309,Jorhat,semi-medium,web form
+R0310,Sonitpur,marginal,email
+R0311,Karbi Anglong,semi-medium,email
+R0312,Jorhat,marginal,camp
+R0313,Barpeta,marginal,web form
+R0314,Kamrup Metropolitan,semi-medium,email
+R0315,Kamrup Metropolitan,medium,web form
+R0316,Sonitpur,marginal,camp
+R0317,Kamrup Metropolitan,medium,web form
+R0318,Dhubri,semi-medium,web form
+R0319,Jorhat,large,email
+R0320,Barpeta,marginal,post
+R0321,Guwahati Development Authority area,semi-medium,email
+R0322,Guwahati Development Authority area,semi-medium,email
+R0323,Guwahati Development Authority area,small,email
+R0324,Guwahati Development Authority area,large,email
+R0325,Guwahati Development Authority area,semi-medium,email
+R0326,Guwahati Development Authority area,small,email
+R0327,Guwahati Development Authority area,small,email
+R0328,outside Assam,large,email
+R0329,outside Assam,large,email
+R0330,outside Assam,marginal,email

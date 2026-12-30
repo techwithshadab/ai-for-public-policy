@@ -1,0 +1,42 @@
+{
+  "name": "Reliance Certificate, fee concession (illustrative criteria)",
+  "source": "FIXTURE. These criteria are invented for the demo. Replace every entry with the notified rule and put the real clause in legal_ref before this is shown to anyone deciding a real application.",
+  "criteria": [
+    {
+      "id": "C1",
+      "label": "Operational holding",
+      "field": "holding_hectares",
+      "operator": "<=",
+      "value": 2.0,
+      "legal_ref": "<notification clause for the small and marginal threshold>",
+      "evidence": "Jamabandi extract, or the Circle Officer's holding certificate"
+    },
+    {
+      "id": "C2",
+      "label": "Parcel is in a notified revenue circle",
+      "field": "circle_notified",
+      "operator": "==",
+      "value": true,
+      "legal_ref": "<notification listing the circles where the service is live>",
+      "evidence": "the circle name, checked against the notified list"
+    },
+    {
+      "id": "C3",
+      "label": "Record status",
+      "field": "record_status",
+      "operator": "in",
+      "value": ["settled", "mutation_complete"],
+      "legal_ref": "<clause excluding parcels under dispute>",
+      "evidence": "the current Jamabandi entry and any pending mutation case number"
+    },
+    {
+      "id": "C4",
+      "label": "No pending revenue dispute on the parcel",
+      "field": "pending_dispute",
+      "operator": "==",
+      "value": false,
+      "legal_ref": "<clause on parcels before a revenue court>",
+      "evidence": "a search of the revenue court register for the parcel"
+    }
+  ]
+}

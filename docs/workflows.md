@@ -134,3 +134,19 @@ be published as such rather than scaled.
 5. The tool must be able to refuse
 6. Rewrite the model's draft in your own voice
 7. Decide in advance what would prove you wrong
+
+---
+
+## Where each demo sits in the stages
+
+| Stage | Demos |
+|---|---|
+| 2. Gather evidence | 03 register extraction, 04 grounded QA |
+| 3. Work the data | 01 Time Machine, 02 consultation triage, 08 consultation coverage |
+| 4. Build the thing | 01 Time Machine, 07 eligibility reasoner |
+| 5. Make it admit what it does not know | 01 grades, 03 accuracy floor, 04 calibrated refusal, 07 cannot-determine, 08 missing denominator |
+| 6. Communicate | 06 claim provenance audit |
+| 7. Ship and keep honest | 05 notification diff, 06 in CI, 09 notification watch |
+
+For these stages run end to end as five concrete pieces of work, see
+[recipes.md](recipes.md).

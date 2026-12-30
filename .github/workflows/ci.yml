@@ -16,11 +16,25 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Generate the synthetic village
         run: python demos/01-land-record-time-machine/src/generate_village.py
-      - name: Time Machine tests
-        run: python -m pytest demos/01-land-record-time-machine/tests -q
+      - name: All test suites
+        run: python -m pytest demos/*/tests -q
       - name: Every terminal demo runs
         run: |
           python demos/02-consultation-triage/src/triage.py > /dev/null
           python demos/03-indic-register-extraction/src/extract.py --pages 3 > /dev/null
           python demos/04-policy-doc-qa/src/ask.py --calibrate > /dev/null
           python demos/05-notification-diff/src/diffnote.py > /dev/null
+          python demos/07-eligibility-reasoner/src/eligible.py > /dev/null
+          python demos/08-consultation-coverage/src/generate_responses.py > /dev/null
+          python demos/08-consultation-coverage/src/coverage.py > /dev/null
+          python demos/09-notification-watch/src/watch.py --run 1 --date 2026-12-01 --reset > /dev/null
+          python demos/09-notification-watch/src/watch.py --run 2 --date 2026-12-08 > /dev/null
+
+      - name: Claim provenance gate (demonstration, expected to fail the fixture)
+        run: |
+          if python demos/06-claim-provenance/src/audit.py > /dev/null; then
+            echo "The fixture draft is supposed to contain unsourced figures."
+            echo "If this passes, the auditor has stopped detecting them."
+            exit 1
+          fi
+          echo "Auditor correctly rejected the fixture draft."
